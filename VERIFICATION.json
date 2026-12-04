@@ -1,0 +1,16 @@
+{
+ "service": "derivation-copilot",
+ "command": "python3 -m pytest -q",
+ "exit": 0,
+ "result": "============================== 16 passed in 2.42s ==============================",
+ "test_files": 1,
+ "seconds": 4.49,
+ "evidence_class": "MEASURED_LOCAL_NOT_INDEPENDENTLY_REPRODUCIBLE",
+ "limit": "Source is withheld, so this run cannot be reproduced by a third party; it is a recorded local test run, not an audit.",
+ "related_sealed_bundles": [
+  "e397r-per-replica-proofs-2026-11-26",
+  "e399r-cross-host-proof-2026-11-26",
+  "e455m-derivational-repair-2026-11-27",
+  "ksr3-proofloop-falsework-keystone-rsi-2026-12-01"
+ ]
+}
